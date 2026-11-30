@@ -403,6 +403,7 @@ function buildFallbackContent(): PublicContent {
   const settings: Record<string, string> = {
     menuMode: siteJson.menu.mode,
     whatsapp: siteJson.contact.whatsapp,
+    phone: (siteJson.contact as { phone?: string }).phone || '',
     placeId: siteJson.reviews.placeId || '',
   };
 

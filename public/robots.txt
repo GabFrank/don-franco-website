@@ -1,4 +1,23 @@
+# Buscadores y asistentes de IA que consultan el sitio para responder
+# (búsqueda y pedidos de un usuario): siempre permitidos.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+Allow: /
+Disallow: /admin
+Disallow: /api/
+
+# Resto (incluye rastreadores de entrenamiento: GPTBot, ClaudeBot,
+# Google-Extended, Applebot-Extended). Permitidos hasta que el
+# propietario decida lo contrario.
 User-agent: *
 Allow: /
+Disallow: /admin
+Disallow: /api/
 
 Sitemap: https://donfrancorestaurante.com/sitemap.xml

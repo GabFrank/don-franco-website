@@ -1,9 +1,10 @@
 {
   "siteName": "Don Franco",
   "tagline": "RESTAURANTE ARTESANAL",
-  "metaDescription": "Hamburguesas artesanales, cervezas caseras y parrilla en Salto del Guairá. Don Franco: donde la pasión por lo artesanal se encuentra con el sabor auténtico.",
+  "metaDescription": "Hamburguesas artesanales, cerveza de nuestra propia fábrica y parrilla en Salto del Guairá, Paraguay. Abierto todos los días de 17 a 00 h. Pedí o reservá por WhatsApp.",
   "hero": {
     "title": "DON FRANCO",
+    "titleImage": "/titulo-don-franco.png",
     "tagline": "RESTAURANTE ARTESANAL",
     "description": "Hamburguesas artesanales, cerveza casera y parrilla en Salto del Guairá.",
     "ctaText": "VER MENÚ",
@@ -42,7 +43,11 @@
     "intro": "Conoce nuestro espacio y platos.",
     "emptyMessage": "Próximamente agregaremos más fotos de nuestro restaurante.",
     "fallbackImages": [
-      "1o5v0cSO0KT4q1Mt7uUh6-FOGOwsOWZSS",
+      "1c7YfsZngZ27NNk-Dd8oU6_tKJv0hOwew",
+      "1auWDoGAk1afo6tjlUVzUoRDQNGUxVx2b",
+      "15IgIs_uTgkqhp5bKnZxhJOLnLXpqo9tT",
+      "1HvHMriyxfvCHrB4rZQ1_d_-47Ym3oi1m",
+      "1pjiTnGB3q1UP7j0ihC11lRmZBoULP1cp",
       "1UyhYjsNlt9nHPPWyzPrEkUjBa302YiWL"
     ],
     "folderUrl": "https://drive.google.com/drive/folders/1ZuJnBxiOMcAY5LirsBKXkksJueygO3fL",
@@ -51,26 +56,18 @@
   "reviews": {
     "title": "LO QUE DICEN NUESTROS CLIENTES",
     "placeId": "",
-    "rating": 4.8,
-    "reviewCount": 120,
+    "rating": 0,
+    "reviewCount": 0,
     "linkText": "Ver en Google Maps",
     "mapsUrl": "https://maps.app.goo.gl/AcTKAKwEb1h9hc4K9",
-    "quotes": [
-      {
-        "text": "Las mejores hamburguesas de la zona, y la cerveza artesanal es espectacular.",
-        "author": "Martín G."
-      },
-      {
-        "text": "Ambiente increíble y atención de primera. Volveremos seguro.",
-        "author": "Carolina R."
-      }
-    ]
+    "quotes": []
   },
   "contact": {
     "title": "CONTACTO",
     "whatsappLabel": "WhatsApp",
     "whatsappCta": "Escribinos",
     "whatsapp": "595983327600",
+    "phone": "+595 983 327600",
     "addressLabel": "Dirección",
     "address": "Av. Paraguay c/ 30 de julio, Salto del Guairá, Paraguay",
     "hoursLabel": "Horarios",

@@ -17,15 +17,9 @@ import StickyCtaBar from '../components/StickyCtaBar.astro';
 import { fetchPublicContent } from '../lib/content-api';
 
 const content = await fetchPublicContent();
-const siteName = 'Don Franco';
-const tagline = 'RESTAURANTE ARTESANAL';
-const metaDescription = 'Hamburguesas artesanales, cervezas caseras y parrilla en Salto del Guairá. Don Franco: donde la pasión por lo artesanal se encuentra con el sabor auténtico.';
 ---
 
-<BaseLayout 
-  title={`${siteName} - ${tagline}`}
-  description={metaDescription}
->
+<BaseLayout>
   <Header />
   <main>
     <Hero />
