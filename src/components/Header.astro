@@ -1,5 +1,7 @@
 ---
 import siteData from '../content/site.json';
+import { fetchPublicContent } from '../lib/content-api';
+import { getStoreConfig } from '../lib/store';
 
 const navLinks = [
   { href: '#historia', label: 'Historia' },
@@ -9,6 +11,7 @@ const navLinks = [
 ];
 
 const { whatsapp } = siteData.contact;
+const store = getStoreConfig(await fetchPublicContent());
 ---
 
 <header class="header">
@@ -21,6 +24,9 @@ const { whatsapp } = siteData.contact;
       {navLinks.map(link => (
         <a href={link.href} class="nav-link">{link.label}</a>
       ))}
+      {store.enabled && (
+        <a href={store.url} class="nav-link nav-link--store" target="_blank" rel="noopener">{store.label}</a>
+      )}
       <a 
         href={`https://wa.me/${whatsapp}?text=${encodeURIComponent('Hola, me gustaría hacer un pedido')}`}
         target="_blank"
@@ -51,6 +57,9 @@ const { whatsapp } = siteData.contact;
       {navLinks.map(link => (
         <a href={link.href} class="mobile-nav-link">{link.label}</a>
       ))}
+      {store.enabled && (
+        <a href={store.url} class="mobile-nav-link mobile-nav-link--store" target="_blank" rel="noopener">{store.label}</a>
+      )}
     </nav>
   </div>
   <div class="mobile-menu-overlay" id="mobile-menu-overlay"></div>
@@ -131,6 +140,10 @@ const { whatsapp } = siteData.contact;
 
   .nav-link:hover {
     color: var(--color-accent);
+  }
+
+  .nav-link--store {
+    color: var(--color-accent-2);
   }
 
   .nav-link::after {
@@ -233,6 +246,10 @@ const { whatsapp } = siteData.contact;
     padding: var(--space-3);
     border-radius: var(--radius-md);
     transition: all var(--transition-fast);
+  }
+
+  .mobile-nav-link--store {
+    color: var(--color-accent-2);
   }
 
   .mobile-nav-link:hover {
