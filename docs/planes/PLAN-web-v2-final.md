@@ -34,6 +34,13 @@ Publicar una web que (a) dé hambre y lleve a pedir o reservar por WhatsApp en u
 7. `robots.txt` que permita a los rastreadores de búsqueda y consulta de IA (OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-SearchBot, Claude-User); los de entrenamiento (GPTBot, ClaudeBot, Google-Extended, Applebot-Extended) los decide el propietario. **Revisar en Cloudflare que "AI Crawl Control"/robots administrado no los bloquee por defecto.** `sitemap.xml` generado con `@astrojs/sitemap`.
 8. **Adelantado de la fase 3 (auditoría):** `/menu` en HTML con los precios reales e imágenes con `astro:assets`: son los problemas más graves de SEO y peso. Tarea explícita: cargar el menú real (hoy `menu-digital.json` es de muestra).
 
+### Fase 1c — Editar el contenido por API o MCP
+- **La API ya existe** (`functions/api/*`, doc en `docs/API-ADMIN.md`): REST con `Authorization: Bearer <ADMIN_API_TOKEN>` para textos, menú (categorías, platos, páginas), cervezas, galería, citas de reseñas, contacto, ajustes y `POST /api/publish` (dispara el rebuild).
+- **Camino simple (sin código):** conector de Loom sobre esa API, con escritura por aprobación del propietario. Así cualquier bot autorizado (Marketing, Gerente, CEO Gourmet) cambia un precio o un texto y lo publica, con su OK.
+- **MCP (código chico):** endpoint `/mcp` en una Pages Function (MCP streamable HTTP, sin estado, JSON-RPC) que envuelve las mismas funciones de `functions/_shared` con la misma autenticación. Herramientas: `ver_contenido`, `listar_menu`, `actualizar_plato`, `actualizar_texto`, `cambiar_visibilidad`, `subir_foto`, `publicar`. Lecturas sin aprobación; escrituras con aprobación en Loom (`mcp_proponer`) o desde cualquier cliente MCP (Claude Desktop, etc.).
+- Seguridad: token largo en la bóveda y en Cloudflare (nunca en el repo); `/mcp` y `/api` fuera de la caché; registro de cambios (`updated_at`, quién) y borrado lógico, que la API ya tiene.
+- Pruebas: llamadas reales a la vista previa con token de prueba (leer, cambiar un precio, publicar, volver atrás).
+
 ### Fase 2 — Rediseño con identidad propia (skill frontend-design)
 1. Dirección estética definida a partir del logo y `paleta de colores.png`: tipografía display con carácter (no Inter/Oswald), texto en una sans legible, autohospedadas (`font-display: swap`).
 2. Portada: foto protagonista, propuesta corta, "Abierto hoy 17–00 h" calculado, dos CTAs (Pedir por WhatsApp · Ver menú).
