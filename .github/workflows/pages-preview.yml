@@ -1,7 +1,7 @@
 # Vista previa en Cloudflare Pages (proyecto don-franco-v2), con Functions (/api, /mcp).
 # Corre en cada push a ramas bot/** y a mano. Nunca publica en producción (main):
 # --branch usa el nombre de la rama, así que queda en <rama>.don-franco-v2.pages.dev.
-# Necesita los secretos del repo CLOUDFLARE_API_TOKEN (permiso Pages: Edit) y CLOUDFLARE_ACCOUNT_ID.
+# Necesita el secreto del repo CLOUDFLARE_API_TOKEN (permiso Cloudflare Pages: Edit).
 name: Vista previa Cloudflare Pages
 
 on:
@@ -30,13 +30,16 @@ jobs:
         run: npm ci
 
       - name: Build
+        env:
+          GDRIVE_API_KEY: ${{ secrets.GDRIVE_API_KEY }}
         run: npm run build
 
       - name: Publicar vista previa
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_ACCOUNT_ID: 49e8ed4c53b286765a1bbf92f71b2b75
         run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "::error::Falta el secreto CLOUDFLARE_API_TOKEN"; exit 1; fi
           if [ "${GITHUB_REF_NAME}" = "main" ]; then echo "main no se publica desde acá"; exit 1; fi
           BRANCH="preview-${GITHUB_REF_NAME//\//-}"
           npx --yes wrangler@3 pages deploy dist --project-name don-franco-v2 --branch "$BRANCH" --commit-hash "$GITHUB_SHA" --commit-message "Vista previa ${GITHUB_REF_NAME}"
