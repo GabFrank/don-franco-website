@@ -1,4 +1,6 @@
 :root {
+  /* El sitio ya es oscuro: evita que el navegador lo «oscurezca» a la fuerza */
+  color-scheme: dark;
   /* Brewery Ember Palette */
   --color-bg: #1A1614;
   --color-surface: #2C2520;

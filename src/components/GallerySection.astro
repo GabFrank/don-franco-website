@@ -126,24 +126,66 @@ images = images.slice(0, 12);
     transition: transform var(--transition-slow);
   }
 
+  /* Al pasar el mouse o tocar: la foto queda a la vista y se ilumina un borde naranja
+     que late, como el botón de WhatsApp (antes la tapaba un velo naranja). */
+  .gallery-item {
+    transition: box-shadow var(--transition-base), transform var(--transition-base);
+  }
+
   .gallery-overlay {
     position: absolute;
-    inset: 0;
-    background: rgba(232, 93, 4, 0.9);
+    top: var(--space-3);
+    right: var(--space-3);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(26, 22, 20, 0.6);
     display: flex;
     align-items: center;
     justify-content: center;
     opacity: 0;
     transition: opacity var(--transition-base);
     color: var(--color-text);
+    pointer-events: none;
   }
 
-  .gallery-item:hover img {
-    transform: scale(1.1);
+  .gallery-overlay svg {
+    width: 24px;
+    height: 24px;
   }
 
-  .gallery-item:hover .gallery-overlay {
+  .gallery-item:hover img,
+  .gallery-item:focus-visible img {
+    transform: scale(1.05);
+  }
+
+  .gallery-item:hover,
+  .gallery-item:focus-visible,
+  .gallery-item:active {
+    box-shadow: 0 0 0 3px var(--color-accent);
+    animation: gallery-glow 2s ease-in-out infinite;
+    outline: none;
+  }
+
+  .gallery-item:hover .gallery-overlay,
+  .gallery-item:focus-visible .gallery-overlay {
     opacity: 1;
+  }
+
+  @keyframes gallery-glow {
+    0%, 100% {
+      box-shadow: 0 0 0 3px var(--color-accent), 0 0 0 3px rgba(232, 93, 4, 0.6);
+    }
+    50% {
+      box-shadow: 0 0 0 3px var(--color-accent), 0 0 0 14px rgba(232, 93, 4, 0);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .gallery-item:hover,
+    .gallery-item:focus-visible {
+      animation: none;
+    }
   }
 
   .lightbox {

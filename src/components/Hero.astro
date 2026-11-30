@@ -1,12 +1,15 @@
 ---
 import { fetchPublicContent, getTextBlock, getImages, getR2ImageUrl } from '../lib/content-api';
 import { getMenuPageImageUrl } from '../lib/drive';
+import siteData from '../content/site.json';
 
 const content = await fetchPublicContent();
 
 const title = getTextBlock(content, 'hero', 'hero.title') || 'DON FRANCO';
 const tagline = getTextBlock(content, 'hero', 'hero.tagline') || 'RESTAURANTE ARTESANAL';
 const description = getTextBlock(content, 'hero', 'hero.description') || '';
+// Título de la portada: texto o imagen (PNG transparente). Si hay imagen, el texto queda como alt.
+const titleImage = getTextBlock(content, 'hero', 'hero.titleImage') || (siteData.hero as { titleImage?: string }).titleImage || '';
 const ctaText = getTextBlock(content, 'hero', 'hero.ctaText') || 'VER MENÚ';
 
 const heroImages = getImages(content, 'hero_bg');
@@ -27,7 +30,9 @@ const heroImage = heroImages.length > 0
   
   <div class="hero-content">
     <div class="hero-text">
-      <h1 class="hero-title">{title}</h1>
+      {titleImage
+        ? <h1 class="hero-title hero-title--img"><img src={titleImage} alt={title} width="754" height="410" fetchpriority="high" /></h1>
+        : <h1 class="hero-title">{title}</h1>}
       <p class="hero-tagline">{tagline}</p>
       <p class="hero-description">{description}</p>
       
@@ -106,6 +111,19 @@ const heroImage = heroImages.length > 0
     color: var(--color-text);
     margin-bottom: var(--space-4);
     text-shadow: 0 4px 12px rgba(0, 0, 0, 0.7);
+  }
+
+  .hero-title--img {
+    margin-bottom: var(--space-6);
+    line-height: 0;
+  }
+
+  .hero-title--img img {
+    display: block;
+    width: min(440px, 78vw);
+    height: auto;
+    margin: 0 auto;
+    filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.6));
   }
 
   .hero-tagline {
