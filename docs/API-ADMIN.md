@@ -543,3 +543,12 @@ curl -X POST https://don-franco.com/api/r2/upload \
 - [Runbook PHASE4](../admin/runbooks/PHASE4-admin-spa.md)
 - [Runbook PHASE2](../admin/runbooks/PHASE2-api-routes.md)
 - Repositorio: [GabFrank/don-franco-website](https://github.com/GabFrank/don-franco-website)
+
+## MCP (`/mcp`)
+
+Servidor MCP (streamable HTTP, sin estado) sobre esta misma API, con la misma autenticación (`Authorization: Bearer <ADMIN_API_TOKEN>`). Sirve para Loom, Claude Desktop o cualquier cliente MCP.
+
+- Lectura: `ver_contenido` (textos, categorias_menu, platos, paginas_menu, cervezas, galeria, resenas, imagenes, contacto, ajustes, nota_resenas), `ver_publicaciones`.
+- Escritura: `actualizar`, `crear`, `ocultar`, `mostrar`, `borrar` (lógico), `actualizar_contacto`, `actualizar_ajuste`, `publicar`.
+- Usa los mismos handlers de `/api/*`: misma lista blanca de campos y validaciones. Los cambios se ven después de `publicar`.
+- Prueba local: `scripts/test-mcp.mjs`.
