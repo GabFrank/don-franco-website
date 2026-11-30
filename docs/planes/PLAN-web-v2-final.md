@@ -85,7 +85,7 @@ Aprobado con observaciones (30/11): aplicadas arriba (premisa estática, Places 
 | Cambio de nameservers rompe el correo | Copiar y verificar MX/SPF/DKIM antes del cambio |
 | Cloudflare bloquea bots de IA por defecto | Revisar AI Crawl Control en la zona |
 | WebMCP cambia (ya movió de `navigator` a `document`) | Detrás de bandera, detección de soporte, solo lectura |
-| Rating fijo considerado engañoso | Solo dato en vivo de Places o nada |
+| Rating fijo considerado engañoso | Sin `aggregateRating` en el schema; la nota solo como texto visible de Places |
 
 ## 7. Fuera de alcance
 Reservas con agenda propia, pedidos online pagos (eso es la tienda de FRC Gourmet, PR #370/#372), blog.
