@@ -327,5 +327,7 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
 };
 
 /** Sin sesiones ni stream del servidor: GET y DELETE no se usan */
-export const onRequest: PagesFunction<Env> = async () =>
+const methodNotAllowed: PagesFunction<Env> = async () =>
   new Response('Method Not Allowed', { status: 405, headers: { Allow: 'POST' } });
+export const onRequestGet = methodNotAllowed;
+export const onRequestDelete = methodNotAllowed;
