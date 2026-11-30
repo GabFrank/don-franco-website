@@ -2,6 +2,7 @@
 import { fetchPublicContent, getTextBlock, getImages, getR2ImageUrl } from '../lib/content-api';
 import { getMenuPageImageUrl } from '../lib/drive';
 import siteData from '../content/site.json';
+import { getStoreConfig } from '../lib/store';
 
 const content = await fetchPublicContent();
 
@@ -10,6 +11,7 @@ const tagline = getTextBlock(content, 'hero', 'hero.tagline') || 'RESTAURANTE AR
 const description = getTextBlock(content, 'hero', 'hero.description') || '';
 // Título de la portada: texto o imagen (PNG transparente). Si hay imagen, el texto queda como alt.
 const titleImage = getTextBlock(content, 'hero', 'hero.titleImage') || (siteData.hero as { titleImage?: string }).titleImage || '';
+const store = getStoreConfig(content);
 const ctaText = getTextBlock(content, 'hero', 'hero.ctaText') || 'VER MENÚ';
 
 const heroImages = getImages(content, 'hero_bg');
@@ -38,6 +40,12 @@ const heroImage = heroImages.length > 0
       
       <div class="hero-ctas">
         <a href="#menu" class="btn btn-primary">Ver menú</a>
+        {store.enabled && (
+          <a href={store.url} class="btn btn-secondary btn-store" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            {store.label}
+          </a>
+        )}
       </div>
     </div>
   </div>
@@ -175,6 +183,17 @@ const heroImage = heroImages.length > 0
     gap: var(--space-4);
     align-items: center;
     width: 100%;
+  }
+
+  .btn-store {
+    background: rgba(26, 22, 20, 0.55);
+    border-color: rgba(250, 243, 232, 0.5);
+    backdrop-filter: blur(4px);
+  }
+
+  .btn-store:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent-2);
   }
 
   @media (min-width: 768px) {
