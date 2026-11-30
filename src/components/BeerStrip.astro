@@ -16,7 +16,10 @@ const beers = content.beers
           : getR2ImageUrl(beer.image_r2_key))
       : null,
     imageVisible: beer.image_r2_key && beer.image_visible == null ? true : (beer.image_visible === 1)
-  }));
+  }))
+  // Solo cervezas con foto real: los dibujos de relleno (/beers/*.svg) no se publican.
+  // Sin ninguna, la sección no se muestra.
+  .filter(beer => beer.image && beer.imageVisible && !/^\/beers\/.+\.svg$/.test(beer.image));
 ---
 
 {beers.length > 0 && (

@@ -10,6 +10,8 @@ const addressLabel = 'Dirección';
 const hoursLabel = 'Horarios';
 
 const whatsapp = content.contact?.whatsapp || '595983327600';
+const phone = content.settings.phone || '+595 983 327600';
+const phoneHref = `tel:+${phone.replace(/\D/g, '')}`;
 const address = content.contact?.address || 'Av. Paraguay c/ 30 de julio, Salto del Guairá, Paraguay';
 const hours = content.contact?.hours || 'Todos los días 17:00 - 00:00';
 ---
@@ -34,6 +36,7 @@ const hours = content.contact?.hours || 'Todos los días 17:00 - 00:00';
         >
           {whatsappCta}
         </a>
+        <p class="contact-value"><a href={phoneHref}>{phone}</a></p>
       </div>
 
       <div class="contact-card">

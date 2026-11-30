@@ -78,6 +78,7 @@ interface SiteData {
   };
   contact: {
     whatsapp: string;
+    phone?: string;
     address: string;
     hours: string;
   };
@@ -142,6 +143,7 @@ sql += `\n-- SETTINGS (configuración global)\n`;
 sql += `INSERT INTO settings (key, value, description) VALUES\n`;
 sql += `  ('menuMode', '${siteData.menu.mode}', 'Modo de visualización del menú: png|digital|both'),\n`;
 sql += `  ('whatsapp', '${siteData.contact.whatsapp}', 'Número de WhatsApp de contacto'),\n`;
+sql += `  ('phone', '${sqlEscape(siteData.contact.phone || '')}', 'Teléfono público (igual que la ficha de Google)'),\n`;
 sql += `  ('placeId', '${siteData.reviews.placeId || ''}', 'Google Place ID para reseñas');\n`;
 
 // ============================================================
@@ -260,11 +262,14 @@ if (menuPagesData.pages && menuPagesData.pages.length > 0) {
 // REVIEW QUOTES + STATS
 // ============================================================
 sql += `\n-- REVIEW QUOTES\n`;
-sql += `INSERT INTO review_quotes (id, author, text, visible, sort_order) VALUES\n`;
-sql += siteData.reviews.quotes.map((q, i) => 
-  `  ('${uuid()}', '${sqlEscape(q.author)}', '${sqlEscape(q.text)}', 1, ${i})`
-).join(',\n');
-sql += `;\n`;
+// Solo reseñas reales (de Google, con permiso); vacío = sin citas
+if (siteData.reviews.quotes.length > 0) {
+  sql += `INSERT INTO review_quotes (id, author, text, visible, sort_order) VALUES\n`;
+  sql += siteData.reviews.quotes.map((q, i) =>
+    `  ('${uuid()}', '${sqlEscape(q.author)}', '${sqlEscape(q.text)}', 1, ${i})`
+  ).join(',\n');
+  sql += `;\n`;
+}
 
 sql += `\n-- REVIEW STATS\n`;
 sql += `INSERT INTO review_stats (rating, review_count, block_visible) VALUES\n`;
