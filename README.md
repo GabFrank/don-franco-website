@@ -1,6 +1,6 @@
 # Don Franco | Restaurante Artesanal
 
-Sitio institucional de una sola página: menú (imágenes A4 desde Google Drive), historia, galería, valoraciones, contacto y mapa. Despliegue estático en DigitalOcean con CI/CD desde GitHub.
+Sitio institucional de una sola página: menú (imágenes A4 desde Google Drive), historia, galería, valoraciones, contacto y mapa. Se publica en Cloudflare Pages (proyecto don-franco-v2) desde GitHub Actions: vista previa en cada rama bot/** y producción a mano con el workflow «Producción Cloudflare Pages».
 
 ## Desarrollo local
 
