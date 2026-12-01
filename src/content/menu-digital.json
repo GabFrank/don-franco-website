@@ -1,125 +1,647 @@
 {
+  "source": "Menu-Don-Franco-final-v2.pdf",
+  "updatedAt": "2026-12-01",
   "categories": [
     {
       "id": "hamburguesas",
       "name": "Hamburguesas",
-      "description": "Burgers artesanales con carne premium 100% paraguaya",
+      "description": "Pan artesanal y carne propia. Todas las hamburguesas incluyen papas fritas.",
       "items": [
         {
-          "id": "classic",
-          "name": "Don Franco Classic",
-          "description": "Medallón de carne 180g, queso cheddar, lechuga, tomate, cebolla caramelizada, salsa especial",
-          "price": 45000,
+          "id": "franquito",
+          "name": "Franquito",
+          "description": "Pan artesanal, 130 g de carne, bacon, queso cheddar, cebolla caramelizada, salsa de la casa.",
+          "price": 40000,
           "currency": "Gs."
         },
         {
-          "id": "bacon-bbq",
-          "name": "Bacon BBQ",
-          "description": "Medallón de carne 180g, bacon crispy, queso cheddar, cebolla frita, salsa BBQ casera",
-          "price": 52000,
+          "id": "don-franco",
+          "name": "Don Franco",
+          "description": "Pan artesanal, 200 g de carne, bacon, queso cheddar, cebolla caramelizada, salsa de la casa.",
+          "price": 55000,
           "currency": "Gs."
         },
         {
-          "id": "craft-burger",
-          "name": "Craft Burger",
-          "description": "Doble medallón 360g, queso azul, rúcula, tomate seco, cebolla caramelizada, reducción balsámica",
-          "price": 68000,
-          "currency": "Gs.",
-          "badge": "Premium"
+          "id": "gran-cheese",
+          "name": "Gran Cheese",
+          "description": "Pan artesanal, 200 g de carne, bacon, queso cheddar, couve crispy, queso empanado, salsa especial.",
+          "price": 60000,
+          "currency": "Gs."
+        },
+        {
+          "id": "mozare",
+          "name": "Mozare",
+          "description": "Pan artesanal, salsa especial, queso empanado, queso cheddar, lechuga, tomate, mayonesa tártara.",
+          "price": 42000,
+          "currency": "Gs."
+        },
+        {
+          "id": "paraiso-del-cheddar",
+          "name": "Paraíso del Cheddar",
+          "description": "Pan artesanal, 130 g de carne, barbacoa, queso cheddar. Piscina de cheddar y bacon extra.",
+          "price": 55000,
+          "currency": "Gs."
+        },
+        {
+          "id": "mita-i",
+          "name": "Mita'i",
+          "description": "Para los más chicos: pan artesanal, 130 g de carne, barbacoa, queso cheddar.",
+          "price": 33000,
+          "currency": "Gs."
+        },
+        {
+          "id": "mita-rusu",
+          "name": "Mita Rusu",
+          "description": "Para los más chicos: pan artesanal, 200 g de carne, barbacoa, queso cheddar.",
+          "price": 42000,
+          "currency": "Gs."
+        },
+        {
+          "id": "extrema",
+          "name": "Extrema",
+          "description": "Pan artesanal, 2 carnes de 200 g, doble bacon, doble queso cheddar, cebolla caramelizada, salsa de la casa.",
+          "price": 78000,
+          "currency": "Gs."
+        },
+        {
+          "id": "mbarete",
+          "name": "Mbarete",
+          "description": "Pan artesanal, 200 g de carne, bacon, queso cheddar, cebolla caramelizada, salsa de la casa, jalapeños.",
+          "price": 63000,
+          "currency": "Gs."
+        },
+        {
+          "id": "sr-miyagi",
+          "name": "Sr. Miyagi",
+          "description": "Sugerencia del chef: pan, carne artesanal, cream cheese, bacon artesanal, couve crispy, tarê artesanal, mix de hongos salteados.",
+          "price": 65000,
+          "currency": "Gs."
+        },
+        {
+          "id": "tentation-burger",
+          "name": "Tentation Burger",
+          "description": "Sugerencia del chef: pan, carne artesanal 200 g, mayonesa casera, mermelada de frutas rojas, bacon artesanal, queso brie.",
+          "price": 65000,
+          "currency": "Gs."
+        },
+        {
+          "id": "don-frango",
+          "name": "Don Frango",
+          "description": "De pollo: pan artesanal, 130 g de pollo a la parrilla, queso mozzarella, tomate, lechuga, salsa de la casa.",
+          "price": 33000,
+          "currency": "Gs."
+        }
+      ]
+    },
+    {
+      "id": "adicionales-de-hamburguesa",
+      "name": "Adicionales de hamburguesa",
+      "description": "Para sumar a tu hamburguesa.",
+      "items": [
+        {
+          "id": "jalapeno",
+          "name": "Jalapeño",
+          "description": "",
+          "price": 8000,
+          "currency": "Gs."
+        },
+        {
+          "id": "extra-bacon",
+          "name": "Extra bacon",
+          "description": "",
+          "price": 8000,
+          "currency": "Gs."
+        },
+        {
+          "id": "cebolla-morada",
+          "name": "Cebolla morada",
+          "description": "",
+          "price": 3000,
+          "currency": "Gs."
+        },
+        {
+          "id": "aros-de-cebolla",
+          "name": "Aros de cebolla",
+          "description": "",
+          "price": 14000,
+          "currency": "Gs."
+        },
+        {
+          "id": "pepinillos",
+          "name": "Pepinillos",
+          "description": "",
+          "price": 4000,
+          "currency": "Gs."
+        },
+        {
+          "id": "mayonesa-de-mostaza-y-miel",
+          "name": "Mayonesa de mostaza y miel",
+          "description": "",
+          "price": 4000,
+          "currency": "Gs."
+        },
+        {
+          "id": "mayonesa-de-bacon",
+          "name": "Mayonesa de bacon",
+          "description": "",
+          "price": 3000,
+          "currency": "Gs."
+        },
+        {
+          "id": "huevo-frito",
+          "name": "Huevo frito",
+          "description": "",
+          "price": 5000,
+          "currency": "Gs."
+        },
+        {
+          "id": "extra-cheddar",
+          "name": "Extra cheddar",
+          "description": "",
+          "price": 6000,
+          "currency": "Gs."
+        },
+        {
+          "id": "pan-de-ajo",
+          "name": "Pan de ajo",
+          "description": "",
+          "price": 13000,
+          "currency": "Gs."
+        },
+        {
+          "id": "papas-extra",
+          "name": "Papas extra",
+          "description": "",
+          "price": 12000,
+          "currency": "Gs."
+        }
+      ]
+    },
+    {
+      "id": "entradas-y-para-compartir",
+      "name": "Entradas y para compartir",
+      "description": "Para compartir con la familia y amigos. Adicionales: cheddar ₲ 10.000, bacon ₲ 12.000.",
+      "items": [
+        {
+          "id": "quesadilla-de-pollo",
+          "name": "Quesadilla de pollo",
+          "description": "Con salsa picante y guacamole.",
+          "price": 38000,
+          "currency": "Gs."
+        },
+        {
+          "id": "quesadilla-de-carne",
+          "name": "Quesadilla de carne",
+          "description": "Con salsa picante y guacamole.",
+          "price": 42000,
+          "currency": "Gs."
+        },
+        {
+          "id": "quesadilla-4-quesos",
+          "name": "Quesadilla 4 quesos",
+          "description": "Con salsa picante y guacamole.",
+          "price": 33000,
+          "currency": "Gs."
+        },
+        {
+          "id": "picada-fria-mediana",
+          "name": "Picada fría (mediana)",
+          "description": "Jamón, queso mozzarella, aceitunas, salamín, palmito, huevo de codorniz.",
+          "price": 40000,
+          "currency": "Gs."
+        },
+        {
+          "id": "picada-fria-grande",
+          "name": "Picada fría (grande)",
+          "description": "Jamón, queso mozzarella, aceitunas, salamín, palmito, huevo de codorniz.",
+          "price": 60000,
+          "currency": "Gs."
+        },
+        {
+          "id": "ensalada-cesar",
+          "name": "Ensalada César",
+          "description": "Lechuga, cubitos de pollo, queso mozzarella, crotones, salsa césar al estilo Don Franco.",
+          "price": 42000,
+          "currency": "Gs."
+        },
+        {
+          "id": "aros-de-cebolla-chica",
+          "name": "Aros de cebolla (chica)",
+          "description": "Con salsa de ajo, tártaro y picante.",
+          "price": 14000,
+          "currency": "Gs."
+        },
+        {
+          "id": "aros-de-cebolla-mediana",
+          "name": "Aros de cebolla (mediana)",
+          "description": "Con salsa de ajo, tártaro y picante.",
+          "price": 28000,
+          "currency": "Gs."
+        },
+        {
+          "id": "aros-de-cebolla-grande",
+          "name": "Aros de cebolla (grande)",
+          "description": "Con salsa de ajo, tártaro y picante.",
+          "price": 44000,
+          "currency": "Gs."
+        },
+        {
+          "id": "papas-fritas-chica",
+          "name": "Papas fritas (chica)",
+          "description": "Con salsa de ajo, tártaro y picante.",
+          "price": 13000,
+          "currency": "Gs."
+        },
+        {
+          "id": "papas-fritas-mediana",
+          "name": "Papas fritas (mediana)",
+          "description": "Con salsa de ajo, tártaro y picante.",
+          "price": 25000,
+          "currency": "Gs."
+        },
+        {
+          "id": "papas-fritas-grande",
+          "name": "Papas fritas (grande)",
+          "description": "Con salsa de ajo, tártaro y picante.",
+          "price": 42000,
+          "currency": "Gs."
+        },
+        {
+          "id": "pollito-empanado-mediana",
+          "name": "Pollito empanado (mediana)",
+          "description": "Con papas fritas, salsa picante, salsa de ajo y salsa tártaro.",
+          "price": 42000,
+          "currency": "Gs."
+        },
+        {
+          "id": "pollito-empanado-grande",
+          "name": "Pollito empanado (grande)",
+          "description": "Con papas fritas, salsa picante, salsa de ajo y salsa tártaro.",
+          "price": 65000,
+          "currency": "Gs."
+        },
+        {
+          "id": "milanesitas-mediana",
+          "name": "Milanesitas (mediana)",
+          "description": "Con papas fritas, salsa de ajo, tártaro y picante.",
+          "price": 47000,
+          "currency": "Gs."
+        },
+        {
+          "id": "milanesitas-grande",
+          "name": "Milanesitas (grande)",
+          "description": "Con papas fritas, salsa de ajo, tártaro y picante.",
+          "price": 72000,
+          "currency": "Gs."
+        },
+        {
+          "id": "tilapia-mediana",
+          "name": "Tilapia (mediana)",
+          "description": "Con papas fritas, salsa de ajo, tártaro y picante.",
+          "price": 50000,
+          "currency": "Gs."
+        },
+        {
+          "id": "tilapia-grande",
+          "name": "Tilapia (grande)",
+          "description": "Con papas fritas, salsa de ajo, tártaro y picante.",
+          "price": 72000,
+          "currency": "Gs."
+        },
+        {
+          "id": "picada-don-franco-mediana",
+          "name": "Picada Don Franco (mediana)",
+          "description": "Papas fritas, milanesitas de carne, pollo empanado, tiras de bife, pan de ajo, aceitunas, rolls de jamón y queso, palmito, mandioca frita, salsa de ajo, salsa especial.",
+          "price": 110000,
+          "currency": "Gs."
+        },
+        {
+          "id": "picada-don-franco-grande",
+          "name": "Picada Don Franco (grande)",
+          "description": "Papas fritas, milanesitas de carne, pollo empanado, tiras de bife, pan de ajo, aceitunas, rolls de jamón y queso, palmito, mandioca frita, salsa de ajo, salsa especial.",
+          "price": 180000,
+          "currency": "Gs."
+        }
+      ]
+    },
+    {
+      "id": "carnes",
+      "name": "Carnes",
+      "description": "Cortes seleccionados con papas fritas o mandioca frita, pan de ajo, vegetales asados, farofa, chimichurri y salsa barbacoa.",
+      "items": [
+        {
+          "id": "bife-de-chorizo",
+          "name": "Bife de chorizo",
+          "description": "300 g de carne con papas fritas o mandioca frita, pan de ajo, vegetales asados, farofa, chimichurri, salsa barbacoa.",
+          "price": 120000,
+          "currency": "Gs."
+        },
+        {
+          "id": "bife-ancho",
+          "name": "Bife ancho",
+          "description": "Rib eye premium steak de 300 g con papas fritas o mandioca frita, pan de ajo, vegetales asados, farofa, chimichurri, salsa barbacoa.",
+          "price": 120000,
+          "currency": "Gs."
+        }
+      ]
+    },
+    {
+      "id": "platos",
+      "name": "Platos",
+      "description": "Elegí una proteína y 2 acompañamientos: arroz, puré de papas, papas fritas, mandioca frita, mandioca o ensalada mixta.",
+      "items": [
+        {
+          "id": "pollo-grille",
+          "name": "Pollo grillé",
+          "description": "Con 2 acompañamientos.",
+          "price": 40000,
+          "currency": "Gs."
+        },
+        {
+          "id": "bife-a-caballo",
+          "name": "Bife a caballo",
+          "description": "Con 2 acompañamientos.",
+          "price": 50000,
+          "currency": "Gs."
+        },
+        {
+          "id": "bisteca-suina",
+          "name": "Bisteca suina",
+          "description": "Con 2 acompañamientos.",
+          "price": 40000,
+          "currency": "Gs."
+        },
+        {
+          "id": "tilapia-grille",
+          "name": "Tilapia grillé",
+          "description": "Con 2 acompañamientos.",
+          "price": 44000,
+          "currency": "Gs."
+        },
+        {
+          "id": "milanesa-napolitana",
+          "name": "Milanesa napolitana",
+          "description": "Con 2 acompañamientos.",
+          "price": 55000,
+          "currency": "Gs."
+        }
+      ]
+    },
+    {
+      "id": "extras-para-carnes-y-platos",
+      "name": "Extras para carnes y platos",
+      "description": "Para mejorar tu plato.",
+      "items": [
+        {
+          "id": "extra-carnes-pure-de-papas",
+          "name": "Puré de papas",
+          "description": "",
+          "price": 13000,
+          "currency": "Gs."
+        },
+        {
+          "id": "extra-carnes-arroz",
+          "name": "Arroz",
+          "description": "",
+          "price": 12000,
+          "currency": "Gs."
+        },
+        {
+          "id": "extra-carnes-pan-de-ajo",
+          "name": "Pan de ajo",
+          "description": "",
+          "price": 13000,
+          "currency": "Gs."
+        },
+        {
+          "id": "extra-carnes-papas-extra",
+          "name": "Papas extra",
+          "description": "",
+          "price": 12000,
+          "currency": "Gs."
+        },
+        {
+          "id": "extra-carnes-huevo-frito",
+          "name": "Huevo frito",
+          "description": "",
+          "price": 5000,
+          "currency": "Gs."
+        },
+        {
+          "id": "extra-carnes-carne-de-hamburguesa-130-g",
+          "name": "Carne de hamburguesa 130 g",
+          "description": "",
+          "price": 16000,
+          "currency": "Gs."
+        },
+        {
+          "id": "extra-carnes-carne-de-hamburguesa-200-g",
+          "name": "Carne de hamburguesa 200 g",
+          "description": "",
+          "price": 20000,
+          "currency": "Gs."
         }
       ]
     },
     {
       "id": "pizzas",
       "name": "Pizzas",
-      "description": "Masa artesanal fermentada 48hs",
+      "description": "Masa de la casa. Tuneá tu pizza: borde relleno de catupiry o cheddar ₲ 10.000, jalapeño ₲ 12.000.",
       "items": [
         {
-          "id": "margherita",
-          "name": "Margherita",
-          "description": "Salsa de tomate, mozzarella, albahaca fresca, aceite de oliva",
-          "price": 38000,
+          "id": "calabresa-mediana",
+          "name": "Calabresa (mediana)",
+          "description": "Masa de la casa, calabresa rebanada, queso mozzarella, salsa casera, aceituna.",
+          "price": 60000,
           "currency": "Gs."
         },
         {
-          "id": "pepperoni",
-          "name": "Pepperoni",
-          "description": "Salsa de tomate, mozzarella, pepperoni italiano",
-          "price": 42000,
+          "id": "calabresa-grande",
+          "name": "Calabresa (grande)",
+          "description": "Masa de la casa, calabresa rebanada, queso mozzarella, salsa casera, aceituna.",
+          "price": 95000,
           "currency": "Gs."
         },
         {
-          "id": "cuatro-quesos",
-          "name": "Cuatro Quesos",
-          "description": "Mozzarella, gorgonzola, provolone, parmesano",
-          "price": 48000,
+          "id": "napolitana-mediana",
+          "name": "Napolitana (mediana)",
+          "description": "Masa de la casa, queso mozzarella, queso parmesano, tomates frescos, salsa casera, jamón cocido, aceitunas.",
+          "price": 60000,
+          "currency": "Gs."
+        },
+        {
+          "id": "napolitana-grande",
+          "name": "Napolitana (grande)",
+          "description": "Masa de la casa, queso mozzarella, queso parmesano, tomates frescos, salsa casera, jamón cocido, aceitunas.",
+          "price": 95000,
+          "currency": "Gs."
+        },
+        {
+          "id": "pepperoni-mediana",
+          "name": "Pepperoni (mediana)",
+          "description": "Masa de la casa, pepperoni, queso mozzarella, salsa casera, aceituna.",
+          "price": 65000,
+          "currency": "Gs."
+        },
+        {
+          "id": "pepperoni-grande",
+          "name": "Pepperoni (grande)",
+          "description": "Masa de la casa, pepperoni, queso mozzarella, salsa casera, aceituna.",
+          "price": 100000,
+          "currency": "Gs."
+        },
+        {
+          "id": "pizzanesa-mediana",
+          "name": "Pizzanesa (mediana)",
+          "description": "Masa de la casa, queso mozzarella, salsa casera, aceituna, milanesitas.",
+          "price": 65000,
+          "currency": "Gs."
+        },
+        {
+          "id": "pizzanesa-grande",
+          "name": "Pizzanesa (grande)",
+          "description": "Masa de la casa, queso mozzarella, salsa casera, aceituna, milanesitas.",
+          "price": 100000,
+          "currency": "Gs."
+        },
+        {
+          "id": "mexicana-mediana",
+          "name": "Mexicana (mediana)",
+          "description": "Masa de la casa, mix de pimentones, pimienta calabresa, queso mozzarella, salsa casera, aceituna.",
+          "price": 60000,
+          "currency": "Gs."
+        },
+        {
+          "id": "mexicana-grande",
+          "name": "Mexicana (grande)",
+          "description": "Masa de la casa, mix de pimentones, pimienta calabresa, queso mozzarella, salsa casera, aceituna.",
+          "price": 95000,
+          "currency": "Gs."
+        },
+        {
+          "id": "marguerita-mediana",
+          "name": "Marguerita (mediana)",
+          "description": "Masa de la casa, queso mozzarella, salsa casera, aceituna, tomate y albahaca.",
+          "price": 55000,
+          "currency": "Gs."
+        },
+        {
+          "id": "marguerita-grande",
+          "name": "Marguerita (grande)",
+          "description": "Masa de la casa, queso mozzarella, salsa casera, aceituna, tomate y albahaca.",
+          "price": 87000,
+          "currency": "Gs."
+        },
+        {
+          "id": "pollo-catupiry-mediana",
+          "name": "Pollo catupiry (mediana)",
+          "description": "Masa de la casa, queso catupiry, pollo desmenuzado, salsa casera, aceitunas.",
+          "price": 60000,
+          "currency": "Gs."
+        },
+        {
+          "id": "pollo-catupiry-grande",
+          "name": "Pollo catupiry (grande)",
+          "description": "Masa de la casa, queso catupiry, pollo desmenuzado, salsa casera, aceitunas.",
+          "price": 95000,
+          "currency": "Gs."
+        },
+        {
+          "id": "strogonoff-de-carne-mediana",
+          "name": "Strogonoff de carne (mediana)",
+          "description": "Masa de la casa, strogonoff de carne, salsa casera, batata palha, aceitunas.",
+          "price": 60000,
+          "currency": "Gs."
+        },
+        {
+          "id": "strogonoff-de-carne-grande",
+          "name": "Strogonoff de carne (grande)",
+          "description": "Masa de la casa, strogonoff de carne, salsa casera, batata palha, aceitunas.",
+          "price": 95000,
+          "currency": "Gs."
+        },
+        {
+          "id": "4-quesos-mediana",
+          "name": "4 quesos (mediana)",
+          "description": "Masa de la casa, queso mozzarella, queso catupiry, cream cheese, queso cheddar, salsa casera, aceituna.",
+          "price": 60000,
+          "currency": "Gs."
+        },
+        {
+          "id": "4-quesos-grande",
+          "name": "4 quesos (grande)",
+          "description": "Masa de la casa, queso mozzarella, queso catupiry, cream cheese, queso cheddar, salsa casera, aceituna.",
+          "price": 95000,
+          "currency": "Gs."
+        },
+        {
+          "id": "mozzarella-mediana",
+          "name": "Mozzarella (mediana)",
+          "description": "Masa de la casa, queso mozzarella, salsa casera, aceituna.",
+          "price": 55000,
+          "currency": "Gs."
+        },
+        {
+          "id": "mozzarella-grande",
+          "name": "Mozzarella (grande)",
+          "description": "Masa de la casa, queso mozzarella, salsa casera, aceituna.",
+          "price": 87000,
+          "currency": "Gs."
+        },
+        {
+          "id": "marguerito-mediana",
+          "name": "Marguerito (mediana)",
+          "description": "Masa de la casa, queso mozzarella, salsa casera, aceituna, tomate, albahaca y huevo.",
+          "price": 60000,
+          "currency": "Gs."
+        },
+        {
+          "id": "marguerito-grande",
+          "name": "Marguerito (grande)",
+          "description": "Masa de la casa, queso mozzarella, salsa casera, aceituna, tomate, albahaca y huevo.",
+          "price": 95000,
+          "currency": "Gs."
+        },
+        {
+          "id": "bacon-mediana",
+          "name": "Bacon (mediana)",
+          "description": "Masa de la casa, queso mozzarella, bacon, salsa casera, aceitunas.",
+          "price": 60000,
+          "currency": "Gs."
+        },
+        {
+          "id": "bacon-grande",
+          "name": "Bacon (grande)",
+          "description": "Masa de la casa, queso mozzarella, bacon, salsa casera, aceitunas.",
+          "price": 95000,
+          "currency": "Gs."
+        },
+        {
+          "id": "palmito-golf-mediana",
+          "name": "Palmito golf (mediana)",
+          "description": "Masa de la casa, queso mozzarella, salsa casera, aceituna, palmito, salsa golf.",
+          "price": 60000,
+          "currency": "Gs."
+        },
+        {
+          "id": "palmito-golf-grande",
+          "name": "Palmito golf (grande)",
+          "description": "Masa de la casa, queso mozzarella, salsa casera, aceituna, palmito, salsa golf.",
+          "price": 95000,
           "currency": "Gs."
         }
       ]
     },
     {
-      "id": "cortes",
-      "name": "Cortes Premium",
-      "description": "Carnes seleccionadas a la parrilla",
+      "id": "veggie",
+      "name": "Veggie",
+      "description": "Sin carne: también la pizza 4 quesos, la pizza palmito golf y la hamburguesa Mozare.",
       "items": [
         {
-          "id": "bife-chorizo",
-          "name": "Bife de Chorizo",
-          "description": "300g, con guarnición de papas rústicas y ensalada",
-          "price": 85000,
-          "currency": "Gs.",
-          "badge": "Premium"
-        },
-        {
-          "id": "entraña",
-          "name": "Entraña",
-          "description": "350g, marinada con chimichurri, papas y ensalada",
-          "price": 75000,
-          "currency": "Gs."
-        }
-      ]
-    },
-    {
-      "id": "bebidas",
-      "name": "Bebidas",
-      "description": "Cervezas artesanales y más",
-      "items": [
-        {
-          "id": "cerveza-ipa",
-          "name": "Cerveza Artesanal IPA",
-          "description": "Don Franco Brewery - 500ml",
-          "price": 22000,
-          "currency": "Gs.",
-          "badge": "Artesanal"
-        },
-        {
-          "id": "cerveza-lager",
-          "name": "Cerveza Artesanal Lager",
-          "description": "Don Franco Brewery - 500ml",
-          "price": 20000,
-          "currency": "Gs.",
-          "badge": "Artesanal"
-        },
-        {
-          "id": "cerveza-stout",
-          "name": "Cerveza Artesanal Stout",
-          "description": "Don Franco Brewery - 500ml",
-          "price": 24000,
-          "currency": "Gs.",
-          "badge": "Artesanal"
-        },
-        {
-          "id": "agua",
-          "name": "Agua Mineral",
-          "description": "500ml",
-          "price": 8000,
-          "currency": "Gs."
-        },
-        {
-          "id": "gaseosa",
-          "name": "Gaseosa",
-          "description": "Coca-Cola, Sprite, Fanta - 500ml",
-          "price": 10000,
+          "id": "quesadilla-veggie",
+          "name": "Quesadilla veggie",
+          "description": "Queso mozzarella, queso cheddar.",
+          "price": 33000,
           "currency": "Gs."
         }
       ]
@@ -127,19 +649,600 @@
     {
       "id": "postres",
       "name": "Postres",
-      "description": "El cierre perfecto",
+      "description": "Para completar la velada.",
       "items": [
         {
-          "id": "brownie",
-          "name": "Brownie con Helado",
-          "description": "Brownie casero con helado de vainilla y salsa de chocolate",
+          "id": "beijinho-don-franco",
+          "name": "Beijinho Don Franco",
+          "description": "Mermelada de frutos rojos, cocada artesanal, helado de crema.",
+          "price": 33000,
+          "currency": "Gs."
+        },
+        {
+          "id": "petit-gateau",
+          "name": "Petit gateau",
+          "description": "Volcán de chocolate con helado de crema.",
+          "price": 40000,
+          "currency": "Gs."
+        }
+      ]
+    },
+    {
+      "id": "cerveza-artesanal-don-franco",
+      "name": "Cerveza artesanal Don Franco",
+      "description": "De nuestra propia fábrica, en Salto del Guairá.",
+      "items": [
+        {
+          "id": "ipa-hapee-330-ml",
+          "name": "IPA Hapee (330 ml)",
+          "description": "Estilo American IPA.",
+          "price": 15000,
+          "currency": "Gs."
+        },
+        {
+          "id": "ipa-hapee-1-litro",
+          "name": "IPA Hapee (1 litro)",
+          "description": "Estilo American IPA.",
+          "price": 35000,
+          "currency": "Gs."
+        },
+        {
+          "id": "salto-lager-330-ml",
+          "name": "Salto Lager (330 ml)",
+          "description": "Estilo Pale Ale.",
+          "price": 12000,
+          "currency": "Gs."
+        },
+        {
+          "id": "salto-lager-1-litro",
+          "name": "Salto Lager (1 litro)",
+          "description": "Estilo Pale Ale.",
+          "price": 27000,
+          "currency": "Gs."
+        },
+        {
+          "id": "chopp-de-vino-don-franco-330-ml",
+          "name": "Chopp de vino Don Franco (330 ml)",
+          "description": "Bebida a base de vino gasificada.",
+          "price": 13000,
+          "currency": "Gs."
+        },
+        {
+          "id": "chopp-de-vino-don-franco-1-litro",
+          "name": "Chopp de vino Don Franco (1 litro)",
+          "description": "Bebida a base de vino gasificada.",
+          "price": 28000,
+          "currency": "Gs."
+        }
+      ]
+    },
+    {
+      "id": "drinks-y-tragos",
+      "name": "Drinks y tragos",
+      "description": "Drinks de la casa, caipiriñas y clásicos.",
+      "items": [
+        {
+          "id": "elas-que-lutem",
+          "name": "Elas que lutem",
+          "description": "Piña, Bacardí, almíbar, limón siciliano y tónica.",
+          "price": 38000,
+          "currency": "Gs."
+        },
+        {
+          "id": "the-shelby-sour",
+          "name": "The Shelby Sour",
+          "description": "Whisky Black Label, licor de tangerina, limón, almíbar.",
+          "price": 38000,
+          "currency": "Gs."
+        },
+        {
+          "id": "spring-43",
+          "name": "Spring 43",
+          "description": "Licor 43, piña y Red Bull tropical.",
+          "price": 40000,
+          "currency": "Gs."
+        },
+        {
+          "id": "soda-italiana",
+          "name": "Soda italiana",
+          "description": "Con y sin alcohol: manzana verde, piña, mburucuyá, frutilla, menta.",
           "price": 25000,
           "currency": "Gs."
         },
         {
-          "id": "flan",
-          "name": "Flan Casero",
-          "description": "Con dulce de leche",
+          "id": "caipirina-de-limon",
+          "name": "Caipiriña de limón",
+          "description": "Almíbar, vodka o cachaça.",
+          "price": 30000,
+          "currency": "Gs."
+        },
+        {
+          "id": "caipi-frutas-tropicales",
+          "name": "Caipi frutas tropicales",
+          "description": "Mango, piña, mburucuyá, almíbar. Con azúcar, vodka, cachaça.",
+          "price": 35000,
+          "currency": "Gs."
+        },
+        {
+          "id": "caipi-tropical",
+          "name": "Caipi tropical",
+          "description": "Frutilla, piña, mburucuyá, almíbar. Con azúcar, vodka, cachaça.",
+          "price": 30000,
+          "currency": "Gs."
+        },
+        {
+          "id": "caipi-siciliana",
+          "name": "Caipi siciliana",
+          "description": "Limón siciliano, piña, mburucuyá. Con azúcar, vodka, cachaça.",
+          "price": 35000,
+          "currency": "Gs."
+        },
+        {
+          "id": "caipivino",
+          "name": "Caipivino",
+          "description": "Vino, limón, almíbar.",
+          "price": 30000,
+          "currency": "Gs."
+        },
+        {
+          "id": "daiquiri",
+          "name": "Daiquiri",
+          "description": "Frutilla, almíbar, ron Bacardí.",
+          "price": 33000,
+          "currency": "Gs."
+        },
+        {
+          "id": "moscow-mule",
+          "name": "Moscow mule",
+          "description": "Vodka, limón, jarabe de jengibre y tónica.",
+          "price": 38000,
+          "currency": "Gs."
+        },
+        {
+          "id": "pina-colada",
+          "name": "Piña colada",
+          "description": "Piña, licor de piña y crema, almíbar, ron Bacardí.",
+          "price": 30000,
+          "currency": "Gs."
+        },
+        {
+          "id": "mojito",
+          "name": "Mojito",
+          "description": "Limón, almíbar, menta, ron Bacardí, agua con gas.",
+          "price": 25000,
+          "currency": "Gs."
+        },
+        {
+          "id": "gin-frutas-rojas",
+          "name": "Gin frutas rojas",
+          "description": "Gin, frutilla, té de frutas rojas, especias, agua tónica.",
+          "price": 35000,
+          "currency": "Gs."
+        },
+        {
+          "id": "gin-tropical",
+          "name": "Gin tropical",
+          "description": "Gin, naranja, mburucuyá, energético tropical.",
+          "price": 35000,
+          "currency": "Gs."
+        }
+      ]
+    },
+    {
+      "id": "dosis",
+      "name": "Dosis",
+      "description": "",
+      "items": [
+        {
+          "id": "tequila-ouro",
+          "name": "Tequila Ouro",
+          "description": "",
+          "price": 18000,
+          "currency": "Gs."
+        },
+        {
+          "id": "cachaca",
+          "name": "Cachaça",
+          "description": "",
+          "price": 10000,
+          "currency": "Gs."
+        },
+        {
+          "id": "licor-43",
+          "name": "Licor 43",
+          "description": "",
+          "price": 20000,
+          "currency": "Gs."
+        },
+        {
+          "id": "campari",
+          "name": "Campari",
+          "description": "",
+          "price": 18000,
+          "currency": "Gs."
+        },
+        {
+          "id": "jagermeister",
+          "name": "Jägermeister",
+          "description": "",
+          "price": 20000,
+          "currency": "Gs."
+        },
+        {
+          "id": "jw-black-label",
+          "name": "JW Black Label",
+          "description": "",
+          "price": 25000,
+          "currency": "Gs."
+        },
+        {
+          "id": "jw-red-label",
+          "name": "JW Red Label",
+          "description": "",
+          "price": 18000,
+          "currency": "Gs."
+        },
+        {
+          "id": "jw-gold-reserve",
+          "name": "JW Gold Reserve",
+          "description": "",
+          "price": 60000,
+          "currency": "Gs."
+        },
+        {
+          "id": "buchanan-s",
+          "name": "Buchanan's",
+          "description": "",
+          "price": 25000,
+          "currency": "Gs."
+        },
+        {
+          "id": "ciroc-azul-y-rojo",
+          "name": "Ciroc azul y rojo",
+          "description": "",
+          "price": 25000,
+          "currency": "Gs."
+        },
+        {
+          "id": "grey-goose",
+          "name": "Grey Goose",
+          "description": "",
+          "price": 35000,
+          "currency": "Gs."
+        },
+        {
+          "id": "absolut",
+          "name": "Absolut",
+          "description": "",
+          "price": 20000,
+          "currency": "Gs."
+        },
+        {
+          "id": "smirnoff",
+          "name": "Smirnoff",
+          "description": "",
+          "price": 18000,
+          "currency": "Gs."
+        }
+      ]
+    },
+    {
+      "id": "cervezas",
+      "name": "Cervezas",
+      "description": "",
+      "items": [
+        {
+          "id": "heineken-250-ml",
+          "name": "Heineken 250 ml",
+          "description": "",
+          "price": 12000,
+          "currency": "Gs."
+        },
+        {
+          "id": "heineken-650-ml",
+          "name": "Heineken 650 ml",
+          "description": "",
+          "price": 22000,
+          "currency": "Gs."
+        },
+        {
+          "id": "heineken-silver-650-ml",
+          "name": "Heineken Silver 650 ml",
+          "description": "",
+          "price": 22000,
+          "currency": "Gs."
+        },
+        {
+          "id": "coronita-210-ml",
+          "name": "Coronita 210 ml",
+          "description": "",
+          "price": 12000,
+          "currency": "Gs."
+        },
+        {
+          "id": "corona-620-ml",
+          "name": "Corona 620 ml",
+          "description": "",
+          "price": 22000,
+          "currency": "Gs."
+        },
+        {
+          "id": "brahma-chopp-330-ml",
+          "name": "Brahma chopp 330 ml",
+          "description": "",
+          "price": 12000,
+          "currency": "Gs."
+        },
+        {
+          "id": "brahma-chopp-torre-1-litro",
+          "name": "Brahma chopp torre 1 litro",
+          "description": "",
+          "price": 27000,
+          "currency": "Gs."
+        },
+        {
+          "id": "skol-600-ml",
+          "name": "Skol 600 ml",
+          "description": "",
+          "price": 22000,
+          "currency": "Gs."
+        },
+        {
+          "id": "skol-1-litro",
+          "name": "Skol 1 litro",
+          "description": "",
+          "price": 18000,
+          "currency": "Gs."
+        },
+        {
+          "id": "original-600-ml",
+          "name": "Original 600 ml",
+          "description": "",
+          "price": 22000,
+          "currency": "Gs."
+        },
+        {
+          "id": "bud-66-710-ml",
+          "name": "Bud 66 710 ml",
+          "description": "",
+          "price": 22000,
+          "currency": "Gs."
+        },
+        {
+          "id": "pilsen-1-litro",
+          "name": "Pilsen 1 litro",
+          "description": "",
+          "price": 18000,
+          "currency": "Gs."
+        },
+        {
+          "id": "patagonia-weisse-y-amber-710-ml",
+          "name": "Patagonia Weisse y Amber 710 ml",
+          "description": "",
+          "price": 22000,
+          "currency": "Gs."
+        },
+        {
+          "id": "stella-artois-600-ml",
+          "name": "Stella Artois 600 ml",
+          "description": "",
+          "price": 22000,
+          "currency": "Gs."
+        },
+        {
+          "id": "heineken-0-0-330-ml",
+          "name": "Heineken 0,0 330 ml",
+          "description": "",
+          "price": 14000,
+          "currency": "Gs."
+        },
+        {
+          "id": "michelob-330-ml",
+          "name": "Michelob 330 ml",
+          "description": "",
+          "price": 12000,
+          "currency": "Gs."
+        }
+      ]
+    },
+    {
+      "id": "jugos-naturales",
+      "name": "Jugos naturales",
+      "description": "",
+      "items": [
+        {
+          "id": "jugo-de-naranja-500-ml",
+          "name": "Jugo de naranja (500 ml)",
+          "description": "",
+          "price": 15000,
+          "currency": "Gs."
+        },
+        {
+          "id": "jugo-de-naranja-1-litro",
+          "name": "Jugo de naranja (1 litro)",
+          "description": "",
+          "price": 30000,
+          "currency": "Gs."
+        },
+        {
+          "id": "jugo-de-limon-500-ml",
+          "name": "Jugo de limón (500 ml)",
+          "description": "",
+          "price": 15000,
+          "currency": "Gs."
+        },
+        {
+          "id": "jugo-de-limon-1-litro",
+          "name": "Jugo de limón (1 litro)",
+          "description": "",
+          "price": 30000,
+          "currency": "Gs."
+        },
+        {
+          "id": "jugo-de-pina-500-ml",
+          "name": "Jugo de piña (500 ml)",
+          "description": "",
+          "price": 15000,
+          "currency": "Gs."
+        },
+        {
+          "id": "jugo-de-pina-1-litro",
+          "name": "Jugo de piña (1 litro)",
+          "description": "",
+          "price": 30000,
+          "currency": "Gs."
+        },
+        {
+          "id": "jugo-de-mburucuya-500-ml",
+          "name": "Jugo de mburucuyá (500 ml)",
+          "description": "",
+          "price": 17000,
+          "currency": "Gs."
+        },
+        {
+          "id": "jugo-de-mburucuya-1-litro",
+          "name": "Jugo de mburucuyá (1 litro)",
+          "description": "",
+          "price": 34000,
+          "currency": "Gs."
+        }
+      ]
+    },
+    {
+      "id": "gaseosas-aguas-y-energeticos",
+      "name": "Gaseosas, aguas y energéticos",
+      "description": "",
+      "items": [
+        {
+          "id": "coca-cola-500-ml",
+          "name": "Coca-Cola 500 ml",
+          "description": "",
+          "price": 10000,
+          "currency": "Gs."
+        },
+        {
+          "id": "coca-cola-zero-500-ml",
+          "name": "Coca-Cola Zero 500 ml",
+          "description": "",
+          "price": 10000,
+          "currency": "Gs."
+        },
+        {
+          "id": "fanta-guarana-500-ml",
+          "name": "Fanta guaraná 500 ml",
+          "description": "",
+          "price": 10000,
+          "currency": "Gs."
+        },
+        {
+          "id": "fanta-pina-500-ml",
+          "name": "Fanta piña 500 ml",
+          "description": "",
+          "price": 10000,
+          "currency": "Gs."
+        },
+        {
+          "id": "fanta-naranja-500-ml",
+          "name": "Fanta naranja 500 ml",
+          "description": "",
+          "price": 10000,
+          "currency": "Gs."
+        },
+        {
+          "id": "sprite-500-ml",
+          "name": "Sprite 500 ml",
+          "description": "",
+          "price": 10000,
+          "currency": "Gs."
+        },
+        {
+          "id": "coca-cola-lata-310-ml",
+          "name": "Coca-Cola lata 310 ml",
+          "description": "",
+          "price": 8000,
+          "currency": "Gs."
+        },
+        {
+          "id": "coca-cola-zero-lata-310-ml",
+          "name": "Coca-Cola Zero lata 310 ml",
+          "description": "",
+          "price": 8000,
+          "currency": "Gs."
+        },
+        {
+          "id": "antartica-lata-310-ml",
+          "name": "Antártica lata 310 ml",
+          "description": "",
+          "price": 8000,
+          "currency": "Gs."
+        },
+        {
+          "id": "antartica-zero-lata-310-ml",
+          "name": "Antártica Zero lata 310 ml",
+          "description": "",
+          "price": 8000,
+          "currency": "Gs."
+        },
+        {
+          "id": "coca-cola-1-litro",
+          "name": "Coca-Cola 1 litro",
+          "description": "",
+          "price": 15000,
+          "currency": "Gs."
+        },
+        {
+          "id": "coca-cola-1-litro-vidrio",
+          "name": "Coca-Cola 1 litro vidrio",
+          "description": "",
+          "price": 15000,
+          "currency": "Gs."
+        },
+        {
+          "id": "coca-cola-1-5-litros",
+          "name": "Coca-Cola 1,5 litros",
+          "description": "",
+          "price": 17000,
+          "currency": "Gs."
+        },
+        {
+          "id": "coca-cola-zero-1-5-litros",
+          "name": "Coca-Cola Zero 1,5 litros",
+          "description": "",
+          "price": 17000,
+          "currency": "Gs."
+        },
+        {
+          "id": "coca-cola-2-litros",
+          "name": "Coca-Cola 2 litros",
+          "description": "",
+          "price": 22000,
+          "currency": "Gs."
+        },
+        {
+          "id": "agua-tonica-schweppes-500-ml",
+          "name": "Agua tónica Schweppes 500 ml",
+          "description": "",
+          "price": 10000,
+          "currency": "Gs."
+        },
+        {
+          "id": "agua-tonica-ginger-y-rose",
+          "name": "Agua tónica Ginger y Rose",
+          "description": "",
+          "price": 10000,
+          "currency": "Gs."
+        },
+        {
+          "id": "red-bull-tradicional",
+          "name": "Red Bull tradicional",
+          "description": "",
+          "price": 18000,
+          "currency": "Gs."
+        },
+        {
+          "id": "red-bull-tropical",
+          "name": "Red Bull tropical",
+          "description": "",
           "price": 18000,
           "currency": "Gs."
         }
