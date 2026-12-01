@@ -1,6 +1,14 @@
 {
   "siteName": "Don Franco",
   "favicon": "/favicon-32.png",
+  "store": {
+    "enabled": true,
+    "url": "https://app.frc-gourmet.com/tienda/",
+    "label": "Pedí online",
+    "title": "Pedí online",
+    "description": "Hacé tu pedido desde el celular, sin llamadas ni esperas: elegí del menú, confirmá y seguí el estado de tu pedido.",
+    "badge": "Nuevo"
+  },
   "tagline": "RESTAURANTE ARTESANAL",
   "metaDescription": "Hamburguesas artesanales, cerveza de nuestra propia fábrica y parrilla en Salto del Guairá, Paraguay. Abierto todos los días de 17 a 00 h. Pedí o reservá por WhatsApp.",
   "hero": {
