@@ -18,6 +18,8 @@ import StickyCtaBar from '../components/StickyCtaBar.astro';
 import { fetchPublicContent } from '../lib/content-api';
 
 const content = await fetchPublicContent();
+// En modo PNG el menú se ve solo en el visor a pantalla completa: no hace falta la sección.
+const showMenuSection = (content.settings.menuMode || 'png') !== 'png';
 ---
 
 <BaseLayout>
@@ -26,7 +28,7 @@ const content = await fetchPublicContent();
     <Hero />
     <StorySection />
     <BeerStrip />
-    <MenuSection />
+    {showMenuSection && <MenuSection />}
     <StoreSection />
     <GallerySection />
     <ReviewsSection />

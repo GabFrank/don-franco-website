@@ -21,7 +21,7 @@ const whatsapp = content.contact?.whatsapp || '595983327600';
   .whatsapp-float {
     position: fixed;
     right: var(--space-4);
-    z-index: 9999;
+    z-index: var(--z-overlay); /* debajo del visor del menú */
     width: 56px;
     height: 56px;
     background: #25D366;
