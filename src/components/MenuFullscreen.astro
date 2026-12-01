@@ -1,6 +1,23 @@
 ---
-// Menu fullscreen component for PNG mode
+// Visor del menú a pantalla completa (modo PNG). Todo enlace a #menu lo abre directo.
+import { fetchPublicContent, getR2ImageUrl } from '../lib/content-api';
+import { getMenuPageImageUrl } from '../lib/drive';
+
+const content = await fetchPublicContent();
+const mode = content.settings.menuMode || 'png';
+const menuPages = (mode === 'png' || mode === 'both')
+  ? content.menu.pages.map((page) => ({
+      url: page.r2_key.startsWith('http')
+        ? getMenuPageImageUrl({ url: page.r2_key })
+        : getR2ImageUrl(page.r2_key),
+      alt: page.title || 'Página de menú',
+    }))
+  : [];
 ---
+
+<script define:vars={{ menuPages }}>
+  window.__menuPages = menuPages;
+</script>
 
 <div class="menu-fullscreen" id="menu-fullscreen">
   <div class="menu-fullscreen-header">
@@ -234,6 +251,25 @@
   window.addEventListener('open-menu-fullscreen', ((e: CustomEvent) => {
     openMenu(e.detail.pages);
   }) as EventListener);
+
+  // «Ver menú», «Menú» del encabezado, barra fija y pie: abren el visor sin pasar por una sección.
+  const isMenuLink = (a: HTMLAnchorElement) => {
+    const href = a.getAttribute('href') || '';
+    return href === '#menu' || href === '/#menu';
+  };
+  const hasPages = () => ((window as any).__menuPages || []).length > 0;
+
+  document.addEventListener('click', (e) => {
+    const a = (e.target as HTMLElement)?.closest?.('a') as HTMLAnchorElement | null;
+    if (!a || !isMenuLink(a) || !hasPages()) return;
+    e.preventDefault();
+    openMenu((window as any).__menuPages);
+  });
+
+  if (location.hash === '#menu' && hasPages()) {
+    history.replaceState(null, '', location.pathname + location.search);
+    openMenu((window as any).__menuPages);
+  }
 
   window.addEventListener('keydown', (e) => {
     if (!menuFullscreen?.classList.contains('active')) return;
