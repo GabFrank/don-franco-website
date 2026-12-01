@@ -9,7 +9,9 @@ const menuPages = (mode === 'png' || mode === 'both')
   ? content.menu.pages.map((page) => ({
       url: page.r2_key.startsWith('http')
         ? getMenuPageImageUrl({ url: page.r2_key })
-        : getR2ImageUrl(page.r2_key),
+        : page.r2_key.startsWith('/')
+          ? page.r2_key
+          : getR2ImageUrl(page.r2_key),
       alt: page.title || 'Página de menú',
     }))
   : [];

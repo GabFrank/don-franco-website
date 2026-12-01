@@ -68,7 +68,7 @@
     "rating": 0,
     "reviewCount": 0,
     "linkText": "Ver en Google Maps",
-    "mapsUrl": "https://maps.app.goo.gl/AcTKAKwEb1h9hc4K9",
+    "mapsUrl": "https://maps.app.goo.gl/wN4A5TBEnsf73Gt6A",
     "quotes": []
   },
   "contact": {
@@ -80,16 +80,20 @@
     "addressLabel": "Dirección",
     "address": "Av. Paraguay c/ 30 de julio, Salto del Guairá, Paraguay",
     "hoursLabel": "Horarios",
-    "hours": "Todos los días 17:00 - 00:00"
+    "hours": "Todos los días 17:00 - 00:00",
+    "geo": {
+      "latitude": -24.0641932,
+      "longitude": -54.3078427
+    }
   },
   "map": {
     "title": "CÓMO LLEGAR",
-    "embedUrl": "https://www.google.com/maps?q=Don+Franco+Salto+del+Guair%C3%A1&output=embed",
-    "fallbackLink": "https://maps.app.goo.gl/AcTKAKwEb1h9hc4K9"
+    "embedUrl": "https://www.google.com/maps?q=Don+Franco+Burger+%26+Steak,+Av.+Paraguay,+Salto+del+Guair%C3%A1&ll=-24.0641932,-54.3078427&z=17&output=embed",
+    "fallbackLink": "https://maps.app.goo.gl/wN4A5TBEnsf73Gt6A"
   },
   "footer": {
     "tagline": "Restaurante Artesanal",
-    "mapsUrl": "https://maps.app.goo.gl/AcTKAKwEb1h9hc4K9",
+    "mapsUrl": "https://maps.app.goo.gl/wN4A5TBEnsf73Gt6A",
     "instagramUrl": "https://www.instagram.com/donfrancobs",
     "facebookUrl": "https://www.facebook.com/donfrancobs",
     "legalText": "Todos los derechos reservados."
@@ -98,22 +102,16 @@
     "title": "Nuestras cervezas artesanales",
     "items": [
       {
-        "name": "IPA",
-        "style": "India Pale Ale",
-        "notes": "Amarga y aromática con notas cítricas",
-        "image": "/beers/ipa.svg"
+        "name": "IPA Hapee",
+        "style": "American IPA",
+        "notes": "Nuestra IPA de la casa, en botella de 330 ml o en litro.",
+        "image": "/beers/ipa-hapee.webp"
       },
       {
-        "name": "Lager",
-        "style": "Cerveza clara",
-        "notes": "Suave y refrescante, perfecta para acompañar",
-        "image": "/beers/lager.svg"
-      },
-      {
-        "name": "Stout",
-        "style": "Cerveza oscura",
-        "notes": "Cremosa con sabores tostados y chocolate",
-        "image": "/beers/stout.svg"
+        "name": "Salto Lager",
+        "style": "Pale Ale",
+        "notes": "100% salto guaireña, suave y refrescante. En botella de 330 ml o en litro.",
+        "image": "/beers/salto-lager.webp"
       }
     ]
   }
